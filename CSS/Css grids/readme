@@ -1,0 +1,5 @@
+
+// display flex is just one dimensional proerty 
+// while the grid is having of 2-d proerty yaan aap ek saath row and columns ko target kar skte hain 
+
+// display grid devides the html element in the form of rows and colums 

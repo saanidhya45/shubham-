@@ -1,0 +1,96 @@
+
+this lecture is about all the css units 
+
+percentage px vw vh rem em 
+
+percentage work on the basis of their parents width and the height s
+
+
+vw and vh 
+
+jese hi hum start karte hain element dalna and jo bhi blank blank white background hamara vo ho gaya veiwport 
+
+now mene ek div create kari and uski widht and heiht 100vh kardi to vo div mera pura viewport ki height le lege ho isme bhi wahi parent wala seen hain ki parent hi tumare liye tumahara viewport ban jata hain 
+
+
+now we come to the pixel 
+
+first of all what is the difference between the logical and the physical pixel 
+
+1. Physical Pixel
+
+This is the real tiny dot on your device screen (the actual hardware).
+
+Your phone, laptop, or monitor is made up of millions of these physical pixels.
+
+Example: A Full HD screen = 1920 × 1080 physical pixels.
+
+2. Logical (or CSS) Pixel
+
+This is what CSS uses to measure size, not the hardware dots.
+
+A CSS pixel is more like a "virtual unit" that browsers use to make things look consistent across different screens.
+
+Example: On a high-DPI display (like a modern phone), 1 CSS pixel might actually use 4 or more physical pixels to look sharp.
+
+ek high resolution screens m ppi (pixel per inch ) bhot jyada hote as comparitively to the low resolution screens
+
+em unit 
+by default 1em 16px k equal hota hain 
+lets suppose kisi parent ko main font size 10px dedi and uske child k font ki size 10em kardi to total of 10 * 10 
+100 px it will get in total 
+
+rem 
+rem basically depend on your root elemQent by defaul root element ke content ka size 16px hota hain whenever you are using 10 rem and so the total height it will get of 10 * 16 
+equal to 160 px 
+
+
+📘 CSS Units Notes
+1. Percentage (%)
+
+Ye hamesha apne parent element ke hisaab se kaam karta hai.
+
+Agar width: 50% diya hai to vo apne parent ki width ka half lega.
+
+Height bhi parent ki height ke hisaab se calculate hoti hai.
+
+2. Viewport Units (vw, vh)
+
+Viewport matlab jo browser ka visible area hota hai (jo blank white screen aati hai jab koi element add nahi karte).
+
+1vw = viewport width ka 1%
+
+1vh = viewport height ka 1%
+
+Example:
+
+width: 100vw → pura viewport ki width cover karega.
+
+height: 100vh → pura viewport ki height cover karega.
+
+👉 Is case me tumhara parent = viewport hota hai.
+
+3. Pixels (px)
+Physical Pixel
+
+Ye tumhare device screen ke real tiny dots hote hain (hardware).
+
+Example: Full HD screen = 1920 × 1080 physical pixels.
+
+Logical Pixel (CSS Pixel)
+
+Ye CSS me use hone wala virtual unit hai.
+
+Browser isko use karta hai taki har device pe design same lage.
+
+High-DPI screens pe ek CSS pixel = 4 ya usse zyada physical pixels ho sakte hain.
+
+👉 High resolution screens me PPI (Pixel Per Inch) zyada hota hai as compare to low resolution screens.
+
+4. em
+
+em apne parent element ke font-size ke hisaab se kaam karta hai.
+
+Default: 1em = 16px
+
+Example:

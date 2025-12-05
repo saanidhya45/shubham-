@@ -1,0 +1,31 @@
+
+flexbox --> 1-d layout method 
+
+flexbox-box
+
+powerfull to create different different layouts 
+
+different different componenets ki positioning ko hi to hum layout kehte hain 
+
+kisi bhi parent ko flex mark karo vo 
+then vo flex container ho jata hain and the children of that container of parent are know as flex items 
+
+by default aapki jo horizontal axis hoti hain usko me main axis kehta hun and the vertical axis hoti hain usko main cross axis kehta hun 
+
+we have some important terms 
+
+justify-content  --> jo bhi main axis p item hoga vo justify content sambhal raha hoga 
+
+fd --> row hui to main axix -- horixontal 
+fd --> col hui to main axis -- vertical 
+
+let suppose maine flex direction row mark kar rakhi h to hoga kya ki jo bhi meri horizontal axis hogi vo main axis hogi and jo main axis ko sambhalta hain justify content and 
+jo vertical axis hogi vo cross axis hogi and jo cross axis ko sambhalta hain vo aling items hota hain 
+
+and agar maine flex direction column mark kardi to hoga ueh ki meri abb vertical axis main axis kehlayigi and main axis ko justify content sambahlta hain and the horizontal axis hogi vo cross axis kehlaygi and cross axis ko aling itmes sbhalta hain 
+
+there are also some properties for flex items as well 
+
+order property for change the sewuence of the flex items 
+
+and one of the property is align-self 

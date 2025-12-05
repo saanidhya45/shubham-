@@ -1,0 +1,38 @@
+
+what is display property 
+
+display property yeh define karti hain k kisi bhi element ko hamara jo bhi web page h yaa browser hain usko kaise render karna hain yaa kaise visible karwana hain vo logic hame yeh define karta hain 
+
+we have two types of elements present 
+block and the inline we have already discussed both of them while learing the html and css 
+
+block element 
+
+can be defined in 4 propreties 
+
+1.. always comes in new line
+
+2.. widht extreme left se extreme right tak ki lee leta hain
+
+3.. custom widht and height provide kar skte hain block elements ko 
+
+4.. custom margin and padding provide kar skte hain 
+
+inline elements 
+
+can be define in 4 properties 
+
+1.. if there is a space available next to a inline element then it covers that space (or they try to come in the same line)
+
+2.. jitna aapka content h utna hi widht leta hain 
+
+3.. custom widht and height provide nahi kar skte 
+
+4.. custom maring apply kar paa rahe h but only horizontly and vertically  and padding can be applicable 
+
+
+we have a property called display block by which you can make an inline element as block element 
+
+
+and one more propery called inline-block 
+isme kya hota hain ki agar kisi bhi element ko app agar display inline-block property dete hain to vo element behave to inline k tarah krage but aap usme yeh advantage rahega ki aap custom widht and height provide kar skte hain 

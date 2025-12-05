@@ -1,0 +1,116 @@
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+.container{
+    background-color: rgb(22, 13, 48);
+    height: 50%;
+    position: relative;
+}
+.nav_bar{
+    width: 80%;
+    margin: auto;
+    /* background-color: white; */
+    display: flex;
+    justify-content: space-around;
+    padding: 30px;
+}
+.nav_list{
+    display: flex;
+    justify-content: space-around;
+    list-style: none;
+    width: 30%;
+    color: white;
+    font-size: 1.3rem;
+    font-weight: 700;
+}
+
+.nav_list a{
+    color: white;
+}
+
+.task{
+    position: absolute;
+    top: 50%;
+    left: 43%;
+    /* left: -50%;
+    top: -50%; */
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.section_container{
+    margin-top: 2rem;
+    text-align: center;
+}
+.form_todo{
+    
+    width: 50%;
+    margin: auto;
+    display: flex;
+}
+.form_todo input{
+     height: 40px;
+}
+.form_section{
+    text-align: center;
+    margin-top: 30px;
+    
+}
+.form_signup label{
+    display: block;
+    text-align: left;
+    margin-bottom: 0.4rem;
+    font-size: larger;
+}
+.form_signup input{
+    display: block;
+    width: 100%;
+    padding: 0.6rem;
+}
+.form_signup{
+    max-width: 800px;
+    margin: auto;
+    border: 1px solid #555;
+    padding: 20px;
+    margin-top: 20px;
+    background-color: #edebeb;
+}
+.form_signup textarea {
+    display: block;
+    width: 50%;
+    padding: 0.6rem;
+    resize: vertical; 
+    /* so user can expand only vertically */
+    margin-bottom: 20px;
+}
+.form_group{
+    margin-top: 1rem;
+}
+
+.bg_clr{
+    background-color: black;
+}
+.todo_list{
+    background-color: brown;
+    width: 50%;
+    margin: auto;
+    list-style: none;
+    margin-top: 15px;
+    padding: 1.0rem;
+    text-align: left;
+}
+.todo_list{
+    padding: 0,7rem;
+    background-color: #444;
+    color: cyan;
+    margin-top: 1rem;
+    text-transform: capitalize;
+}

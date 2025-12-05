@@ -1,0 +1,64 @@
+
+<!-- HTML FORMS  -->
+
+ <!-- type of structure to collect data
+  data ? what kind of data any user information can over here is present in the form  -->
+
+<!-- tags present to create forms  -->
+
+ form -- to create html forms for user input 
+ <!-- input -- many forms m exist kar skta hain ki user se jo aap input lee rahe hain uska type kya h  -->
+ 
+ label --> crete label ,,
+
+ there is a for attribute inside the label tag which must be equal to the inputs id attribute 
+
+ id attribute of inputs tag must be equal to the for attribute of the labels tag for linking purpose 
+
+
+ there are lots of form element does exist 
+ like select for creating the dropdown menu 
+ and the other one  is option to add option to the dropdown menu 
+
+ textarea to create large area of text from which we can take multi line input from the user 
+
+ fieldset for grouping of elements 
+
+
+ You said:
+we have created a drop down using select and option in which i am only able to select the single option over there and the thing is that i want to select the multiple option from the drop down is it possible to do so if yes then how can i do that
+ChatGPT said:
+
+Yes bro, it’s possible 👍.
+By default, <select> allows only one option to be selected. If you want to select multiple options, you just need to add the multiple attribute inside your <select> tag.
+
+Here’s an example:
+
+<label for="fruits">Choose fruits:</label>
+<select id="fruits" name="fruits" multiple>
+  <option value="apple">Apple</option>
+  <option value="banana">Banana</option>
+  <option value="orange">Orange</option>
+  <option value="mango">Mango</option>
+</select>
+
+
+Got it 👍
+Right now, your radios are not connected, so they all work like separate buttons.
+
+To make sure only one option can be selected at a time, you need to give them the same name attribute.
+
+Here’s the fixed code 👇
+
+<input type="radio" id="for_radio1" name="gender" value="male">
+<label for="for_radio1">Male</label> 
+<br><br>
+
+<input type="radio" id="for_radio2" name="gender" value="female">
+<label for="for_radio2">Female</label>
+<br><br>
+
+<input type="radio" id="for_radio3" name="gender" value="other">
+<label for="for_radio3">Other</label>
+
+use the name attribute to grouping of all the radio buttons together 

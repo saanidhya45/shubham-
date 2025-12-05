@@ -1,0 +1,79 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+html,body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    width: 100%;
+    background: linear-gradient(to bottom right,#ffa585, #45c5d8);
+    color: white;
+}
+
+.container{
+    display: flex;
+    flex-direction: column;
+    border: 1px solid white;
+    padding: 30px;
+    height: 350px;
+    box-shadow: -8px,-8px,16px, rgb(255, 255, 255);
+    
+}
+
+.label_div{
+    display: flex;
+    margin: 8px 0px;
+
+}
+.label_div p{
+    flex-basis: 100%;
+    font-size: 18px;
+}
+/*  */
+input[type="range"]{
+    margin: 10px 0px;
+}
+h3{
+    color: white;
+    margin-bottom: 10px;
+    
+}
+.same{
+    display: flex;
+    justify-content: space-between;
+    color: white;
+    font-weight: 800;
+    gap: 30px;
+}
+
+.check_class{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+#input_display{
+    padding: 0 2px;
+    width: 100%;
+    height: 40px;
+    border: none;
+    color: #8f8c8c;
+    outline: none;
+}
+
+.first_button{
+    border:none;
+    margin-top: 10px;
+    height: 30px;
+    background-color: rgb(84, 84, 164);
+    color: white;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.first_button:hover{
+    background-color: blue;
+}

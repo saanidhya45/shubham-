@@ -1,0 +1,14 @@
+table
+
+what is a table 
+
+nothing but just a arrangement of the data in the form of rows and columns 
+
+no of tags are there 
+table 
+tr -- show the no of rows 
+thead -- heading wala content of your body
+tbody -- actual content will lie on the body 
+tfoot -- summaization of data 
+
+

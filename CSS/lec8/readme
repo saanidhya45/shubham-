@@ -1,0 +1,14 @@
+
+
+//// shadows in Css 
+
+/* offset-x | offset-y | color */
+box-shadow 60px -16px taeal
+
+offset-x | offset-y | blur-radius | color
+
+box-shadow 10px 5px 5px black
+
+same for 
+
+text-shadow 1px 1px 2px pink 

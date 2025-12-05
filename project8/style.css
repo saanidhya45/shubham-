@@ -1,0 +1,100 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+html,body{
+    height: 100%;
+    width: 100%;
+    background-color: #fcfcfc;
+}
+.container{
+    height: auto;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    
+}
+.product_box{
+    width: 700px;
+    height: auto;
+    box-shadow: 1px 1px 10px rgba(0,0,0,0.5);
+    display: flex;
+    flex-direction: row;
+    margin-bottom: 15px;
+}
+.image_div{
+    max-height: 100%;
+    width: 30%;
+    border-right: 1px solid rgb(0, 74, 7);
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+.image_div img{
+    height: 170px;
+    width: 170px;
+}
+.description_div{
+    height: 100%;
+    width: 70%;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+}
+.about_div{
+    height: auto;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+button{
+    width: 75px;
+    height: 1.5rem;
+    background-color: red;
+    color: white;
+    text-align: center;
+    /* position: absolute;
+    left: 80%;
+    top: 80%; */
+    border: none;
+    box-shadow: 1px 1px 10px rgba(0,0,0,0.5);
+    cursor: pointer;
+}
+.search_bar{
+    padding: 20px;
+    width: 30%;
+    margin: 0 auto;
+    position: relative;
+}
+.search_bar input{
+    width: 100%;
+    height: 40px;
+    border: 1px solid red;
+    border-radius: 12px;
+    text-align: left;
+    padding-left: 40px;
+    padding-right: 15px;
+    box-shadow: 1px 1px 10px rgba(0, 0, 0, 0.3);
+    font-size: larger;
+    font-weight: bolder;
+}
+.search_bar i{
+    position: absolute;
+    top: 40%;
+    left: 6%;
+    width: 18px;
+    height: 18px;
+}
+.button_div{
+    display: flex;
+    justify-content: end;
+    padding-right: 20px;
+    height: 100%;
+}

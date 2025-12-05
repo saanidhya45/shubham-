@@ -1,0 +1,56 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+  <script src="file82.js"defer></script>
+  <style>
+    *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    html,body{
+        height: 100%;
+        width: 100%;
+    }
+
+    .container{
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 30px;
+    }
+    .box{
+        display: flex;
+        justify-content: space-around;
+        width: 40%;
+    }
+    button{
+        height: 80px;
+        width: 200px;
+        font-size: 3rem;
+    }
+    .add_btn{
+        background-color: green;
+    }
+    .sub_btn{
+        background-color: red;
+    }
+  </style>
+<body>
+     <div class="container">
+          <button class="display_button">0</button>
+          <div class="box">
+            <button class="add_btn">+</button>
+            <button class="sub_btn">-</button>
+          </div>
+     </div>
+</body>
+</html>

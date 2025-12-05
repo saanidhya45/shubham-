@@ -1,0 +1,11 @@
+
+Css Media queries
+lets suppose i have different different display size available there and lets suppose i have bunch of elements available to render on scrreen so konsa element meri different different screen size p kaise render hoga 
+jb mere screen ka size x hain to vo particular element kaise render hoga
+jb mere screen ka size 3x hain to vo paricular element kaise render hoga 
+hb mere screen ka size 10x hain to vo particular element kaise render hoga 
+
+
+
+ Media queries is just like if else or a tool by which we can define that how our elemement gonna render or look like in different different screen sizes 
+ 

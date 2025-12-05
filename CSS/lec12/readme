@@ -1,0 +1,13 @@
+/// everything about the css Grid 
+
+grid ka use hi proper and complex complex layout create karne ke liye 
+
+grid se main yeh smjhta hun ki maine ek 2 dimenstional system hain jiso main rows and columns ke form m devide kiya hua hain 
+
+ // powerfull layout create kar skte hain combination of flexbox and grid
+
+ yaha pr abhi same apke paas parent container hoga jisko hum display grid mark kardenge and same uske 
+
+fractional unit to division all the columns and rows cell in eqaul sizes 
+// inline grid and block grid k bikh kaa difference kya hota hain 
+

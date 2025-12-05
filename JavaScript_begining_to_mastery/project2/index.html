@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+        <link rel="stylesheet" href="style.css">
+        <script src="script.js" defer></script>
+</head>
+<body>
+    <div class="container">
+        <h3>PassWord Generator</h3>
+        <input type="text" name="" id="input_display" value="" placeholder="#00000">
+        <input type="range" name="" id="slider">
+        
+        <div class="label_div">
+            <p>Password length</p>
+            <span style="font-size: 18px;" id="slidervalue"></span>
+        </div>
+        
+        <div class="check_class">
+            <div class="one same">
+                <label for="lowercase">Include Lowercase letters (a-z)</label>
+                <input type="checkbox" name="" id="lowercase">
+            </div>
+            <div class="two same">
+                <label for="uppercase">Include uppercase letters (A-Z)</label>
+                <input type="checkbox" name="" id="uppercase">
+            </div>
+            <div class="three same">
+                <label for="Numbers">Include Numbers (0-9)</label>
+                <input type="checkbox" name="" id="Numbers">
+            </div>
+            <div class="four same" style="display: flex;">
+                <label for="Symbols">inclue Symbols (@-*)</label>
+                <input type="checkbox" name="" id="Symbols">
+            </div>
+            
+            <button class="first_button">Genrate PassWord</button>   
+        </div>
+    </div>
+</body>
+</html>

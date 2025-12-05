@@ -1,0 +1,63 @@
+
+ what is tags
+
+it is one of the mark up entityy 
+to provide  your page to definne -content structure formating ,meaning or sementics provide karna chahta hu
+
+html 
+head
+body etc
+
+three types of tags
+
+semantics 
+h1 
+p 
+a 
+ul 
+table 
+img 
+ form 
+ input 
+
+ structure
+ html 
+ head body 
+ header 
+ main 
+ aside 
+ footer 
+ article 
+
+
+ formating
+ b 
+ i 
+ u 
+strong 
+em 
+pre 
+sup 
+sub 
+
+what does the actual meaning of the attributes
+
+attributes are extra information you give to an htlml tag to change how it behaves or looks 
+
+they always go inside the opening tag
+they are written as 
+
+attributes = "value"
+
+<pre> </pre> tag is one of the good tag i have ever seen in the entire html5 that is used to write the text of you paragraph as it is you want 
+
+
+tags vs element 
+
+the combination of the opening and the closing of any tag and whatever content is written inside is know as element 
+
+
+strucural tag 
+
+used to conveny semanting in tags k bina bhi possible h but wahi h ki ek strucute ek proper format provide kar skte hain in tags ki help se 
+ 

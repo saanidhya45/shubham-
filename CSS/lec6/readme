@@ -1,0 +1,29 @@
+
+
+// css position property
+
+what is a css position property
+
+nothing just when i try to define the position of a element 
+that ki vo top se kitni duri pr hoga bottom se kitni duri par hoga left se kitni duri par hoga and right se kitni duri par hoga 
+
+by default static hoti hain 
+
+ by default postion propery static hain and stacic pr aap yeh sab apply nahi kar skate ki top se kisko and down kisko left se itne pixel jao right se itne pixel jao u just cannot do that when you have marked nothing because it is static bydefault 
+
+ now understande the relative postioning property 
+
+ isme hota hain ki agar app kiisis element ko postion relative mark karte hain to jo bhi aapki current window hain jispe aap kam kar rahe hain uske respect m aap us element me ko top left right bottom kahin se bhi move kar skte hain 
+
+now here we come to the abosoulue property in which what happens that jo bhi hum top left right bottom property use karke apply karte hain vo kisike resepect m karta hain vo apne closset anccestor or parent ke respect main kaam karta hain 
+
+
+kisi bhi element ko agar main postion abosoulte mark karta hun to apni postion se upar uth jata hain and jo bhi space available hoti hain vaha vo cover kar leta hain piche wala element uske thats why humko ap dikhta nahi hain until and unless we apply some top left bottom right property on it 
+
+
+now come to the postion relative
+
+let suppose mere pass ek div hain and uske ander kuch element hain and if i mark that element to position absolute
+then it will come up from its current place and free to go anewhere from its current postion respect to its current window and ab main yeh chahta hun ki vo uper to uthe but rahe vo dabbe ke andar  to apne dabbe ya div to postion relative bana do now vo element apne screen p naa ghhumke vo sirf us dabbe yaa div ke respect main hi ghumega 
+ 
+

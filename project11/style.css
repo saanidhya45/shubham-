@@ -1,0 +1,92 @@
+:root{
+    --primary: #47185c;
+    --primary-dark: #14001d;
+}
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+html,body{ 
+    height: 100%;
+    width: 100%;
+    background-color: var(--primary);
+}
+.container{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.box{
+   width: 400px;
+   background-color: white;
+   box-shadow: 1px 1px 10px rgba(245, 34, 34, 0.8);
+   display: flex;
+   flex-direction: column; 
+   padding: 20px;
+}
+.upper{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+form{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    margin-top: 20px;
+}
+.upper h1{
+    font-size: 42px;
+    font-weight: 400;
+}
+.upper p{
+    font-size: 1.2rem;
+    font-weight: 400;
+}
+
+form input{
+    width: 100%;
+    height: 40px;
+    padding: 10px 15px;
+
+}
+form button{
+    width: 100%;
+    height: 40px;
+    padding: 10px 15px;
+    background-color: var(--primary);
+    opacity: 0.9;
+    color: white;
+    cursor: pointer;
+}
+form input:focus-visible{
+    border: 1px solid var(--primary);
+    outline: 1px solid var(--primary-dark);
+}
+form button:hover{
+    opacity: 1;
+    transition: 0.3s ease-in;
+}
+button:active{
+   background-color: var(--primary-dark);
+}
+.qr_container{
+    border: 1px solid var(--primary);
+    display: flex;
+    justify-content: center;
+    display: none;
+}
+.qr_container.show{
+    display: flex;
+}
+
+.qr_container img{
+    height: 150px;
+}
+@media  {
+    
+}

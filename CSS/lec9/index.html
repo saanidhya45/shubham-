@@ -1,0 +1,181 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        html,body{
+            height: 100%;
+            width: 100%;
+            background-color: #E7E7E7;
+
+        }
+        .nav_container{
+            height: 70px;
+            
+            position: relative;
+            background: linear-gradient(90deg, #1CB5E0 0%, #000851 100%);
+        }
+        #nav_list{
+            font-size: 1.5rem;
+            display: flex;
+            justify-content: space-between;
+            list-style: none;
+        }
+        
+        .first_para{
+            font-size: 2.4rem;
+            position: absolute;
+            left: 10%;
+            top: 15%;
+            text-shadow: 2px 3px 3px white;
+        }
+        #anchor_list{
+            /* margin-right: 30px; */
+            top: 25%;
+            left: 75%;
+            position: absolute;
+            font-size: 35px;
+           
+        }
+        a{
+            text-decoration: none;
+            color: white;
+            margin-right: 15px;
+        }
+        .contentBox{
+            width: 60%;
+            margin: auto;
+            /* border: 1px solid black; */
+            font-size: large;
+            padding: 40px;
+            box-shadow: 3px 3px 30px black;
+        }
+        .footer_section{
+            height: 30px;
+            font-size: 20px;
+            background: linear-gradient(90deg, #1CB5E0 0%, #000851 100%);
+            text-align: center;
+            color: white;
+            padding-top: 4px;
+              position: fixed;
+              bottom: 0;
+              left: 0;
+             width: 100%
+        }
+      .item{
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+
+    }
+      .rightbox img{
+         border-radius: 20px;
+         box-shadow: 2px 2px 2px black;
+      }
+        .leftbox{
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+        .rightbox{
+            position: relative;
+        }
+        .right_para{
+            position: absolute;
+            top: 50%;
+            left: 30%;
+        }
+    </style>
+</head>
+<body>
+        <div class="container">
+            <div class="nav_container">
+                <nav>
+                    <ul id="nav_list">
+                        <li>
+                            <p class="first_para">CodeHelp da Dhabha</p>
+                        </li>
+                        <li  id="anchor_list"><a href="#">Home</a>
+                            <a href="#">about</a>
+                            <a href="#">Contact</a>
+                        </li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+        <main>
+        <div class="contentBox">
+            <!-- item1    -->
+             <section>
+                <div class="item">
+                    <div class="leftbox">
+                        <h2>Gulab Jamun</h2>
+                         
+
+                         <ul>
+                            <h2>ingredients</h2>
+                            <li>Bread</li>
+                            <li>Sugar</li>
+                            <li>Milk</li>
+                         </ul>
+
+                         <ol>
+                            <h2>Recipe</h2>
+                            <li>
+                                <p>Lorem ipsum dolor sit.</p>
+                            </li>
+                            <li>Lorem ipsum dolor sit amet consectetur, adipisicing elit.</li>
+                            <li>Lorem ipsum dolor sit amet consectetur.</li>
+                         </ol>
+                    </div>
+                    <div class="rightbox">
+                        <img src="gulab_jamun.webp" alt="image1" width="300px" height="400px">
+                        <p class="right_para">Click here to but</p>
+                    </div>
+                </div>
+             </section>
+             <section>
+                <div class="item">
+                    <div class="leftbox">
+                        <h2>barfi Jamun</h2>
+                         
+
+                         <ul>
+                            <h2>ingredients</h2>
+                            <li>Bread</li>
+                            <li>Sugar</li>
+                            <li>Milk</li>
+                         </ul>
+
+                         <ol>
+                            <h2>Recipe</h2>
+                            <li>
+                                <p>Lorem ipsum dolor sit.</p>
+                            </li>
+                            <li>Lorem ipsum dolor sit amet consectetur, adipisicing elit.</li>
+                            <li>Lorem ipsum dolor sit amet consectetur.</li>
+                         </ol>
+                    </div>
+                    <div class="rightbox">
+                        <img src="kaju-katli.webp" alt="image1" width="300px" height="400px">
+                    </div>
+                </div>
+             </section>
+        </div>
+        </main>
+
+        <footer>
+            <div class="footer_section">
+                <p id="footer_para">CopyRight &copy; CodeHelp da Dhaaba Pvt Ltd 2023 All Rights Reserved</p>
+            </div>
+        </footer>
+</body>
+</html>

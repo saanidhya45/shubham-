@@ -1,0 +1,35 @@
+
+we basically use emmet to speed up html 
+
+id attriubute == used to kisi bhi vastu thing chiiz ko uniquly identify karne k liye hota h 
+
+example differnt roll no for every student 
+
+class --> is like parent level entiry 
+ex class dog --> multiple elements like labra, rottiwieler 
+
+> for nesting the tags for the html 
+
+article + section 
+this is 
+article
+section 
+
+p{this is the} = <p> this is the </p>
+h{this is the heading} = <h> this is the heading </h>
+
+div tage basically used for create divion or for wrapping the code basically used as a container which does not provide any semantics over here 
+
+block elements 
+ek ese elements hote h jo hamesha next line m atte hain and  by default ye extreme left se leke extreme right tk sara k sara space le lete hain acording to contents
+
+inline elements
+ek ese elements hote h ho hamesha agar elements k right m space h to vo space use karte hain or by default ans jitna content hota h wah utna width le lete hain 
+
+paragraph is one of the block elements
+
+// last of the  lecture
+
+list k baare me 
+
+emmit is one of the good ways to 
